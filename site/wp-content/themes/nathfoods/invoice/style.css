@@ -1,0 +1,193 @@
+/* Natha Foods invoice, after the client's Rechnung layout. */
+@page {
+	margin-top: 1.2cm;
+	margin-bottom: 4cm;
+	margin-left: 1.5cm;
+	margin-right: 1.5cm;
+	footer: docFooter;
+}
+
+body {
+	background: #fff;
+	color: #000;
+	margin: 0;
+	font-family: 'Open Sans', sans-serif;
+	font-size: 9pt;
+	line-height: 120%;
+	overflow-wrap: anywhere;
+}
+
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+	width: 100%;
+}
+
+td, th {
+	vertical-align: top;
+	padding: 0;
+	text-align: left;
+	font-weight: normal;
+}
+
+p { margin: 0; }
+
+.nf-bold { font-weight: bold; }
+.nf-red { color: #c00000; }
+
+/* Sender line and logo */
+table.nf-head td.nf-sender {
+	color: #ff0000;
+	font-style: italic;
+	font-weight: bold;
+	font-size: 8pt;
+	vertical-align: middle;
+	width: 60%;
+}
+
+table.nf-head td.nf-logo {
+	text-align: left;
+	width: 40%;
+}
+
+table.nf-head td.nf-logo img {
+	height: 22mm;
+	width: auto;
+}
+
+/* Recipient and invoice data */
+table.nf-addresses {
+	margin-top: 2mm;
+	margin-bottom: 9mm;
+}
+
+table.nf-addresses td.nf-recipient {
+	width: 60%;
+}
+
+table.nf-addresses .nf-doc-title {
+	font-weight: bold;
+	font-size: 9.5pt;
+}
+
+table.nf-addresses .nf-red {
+	font-size: 9.5pt;
+}
+
+table.nf-addresses td.nf-meta {
+	width: 40%;
+}
+
+table.nf-addresses td.nf-meta th {
+	font-weight: bold;
+	width: 45%;
+	padding: 0 0 0.5mm 0;
+}
+
+table.nf-addresses td.nf-meta td {
+	padding: 0 0 0.5mm 0;
+}
+
+/* Items */
+table.nf-items th {
+	background-color: #1f497d;
+	color: #fff;
+	font-weight: bold;
+	font-size: 7.5pt;
+	text-align: center;
+	vertical-align: middle;
+	padding: 1.5mm 1mm;
+	border: 0.3pt solid #1f497d;
+}
+
+table.nf-items td {
+	border: 0.6pt solid #000;
+	text-align: center;
+	padding: 0.8mm 1.5mm;
+}
+
+table.nf-items .nf-pos { width: 10%; }
+table.nf-items .nf-desc { width: 28%; }
+table.nf-items .nf-qty { width: 17%; }
+table.nf-items .nf-tax { width: 10%; }
+table.nf-items .nf-unit { width: 17%; }
+table.nf-items .nf-total { width: 18%; }
+
+table.nf-items td.nf-desc { text-align: left; }
+table.nf-items td.nf-unit,
+table.nf-items td.nf-total { text-align: right; }
+
+table.nf-items .nf-item-meta {
+	font-size: 7pt;
+	color: #555;
+}
+
+table.nf-items .nf-item-meta p,
+table.nf-items .nf-item-meta li,
+table.nf-items .nf-item-meta dt,
+table.nf-items .nf-item-meta dd {
+	display: inline;
+	margin: 0;
+	padding: 0;
+}
+
+/* Totals */
+table.nf-totals {
+	width: 45%;
+	margin-left: 55%;
+	margin-top: 10mm;
+}
+
+table.nf-totals th {
+	text-align: right;
+	padding: 0.4mm 4mm 0.4mm 0;
+	width: 70%;
+}
+
+table.nf-totals td {
+	text-align: right;
+	padding: 0.4mm 0;
+	width: 30%;
+}
+
+table.nf-totals tr.nf-grand th,
+table.nf-totals tr.nf-grand td {
+	color: #c00000;
+	font-weight: bold;
+	border-top: 0.8pt solid #000;
+	border-bottom: 2.4pt double #000;
+	padding-top: 0.8mm;
+	padding-bottom: 0.8mm;
+}
+
+p.nf-payment {
+	margin-top: 8mm;
+	font-size: 8pt;
+	color: #333;
+}
+
+/* Footer */
+#footer.nf-footer {
+	position: absolute;
+	bottom: -3.4cm;
+	left: 0;
+	right: 0;
+	height: 3cm;
+	border-top: 2mm solid #000;
+	padding-top: 1.5mm;
+}
+
+#footer.nf-footer th {
+	color: #c00000;
+	font-weight: bold;
+	text-align: center;
+	width: 33.33%;
+	padding-bottom: 2mm;
+}
+
+#footer.nf-footer td {
+	text-align: center;
+	color: #333;
+	font-size: 8pt;
+	line-height: 135%;
+}

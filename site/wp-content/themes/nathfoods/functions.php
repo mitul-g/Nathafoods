@@ -60,3 +60,4 @@ add_action( 'init', function () {
 add_filter( 'trp_floater_ls_html_v2', '__return_empty_string' );
 
 require get_template_directory() . '/inc/helpers.php';
+require get_template_directory() . '/inc/invoice.php';
